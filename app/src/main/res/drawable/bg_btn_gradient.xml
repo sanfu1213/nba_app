@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 按下時變暗 -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#C69A2C"
+                android:endColor="#A8821E"
+                android:angle="0" />
+            <corners android:radius="40dp" />
+        </shape>
+    </item>
+
+    <!-- 預設漸層金橙 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#F2C977"
+                android:endColor="#D5A83E"
+                android:angle="0" />
+            <corners android:radius="40dp" />
+        </shape>
+    </item>
+</selector>

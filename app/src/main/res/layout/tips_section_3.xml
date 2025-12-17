@@ -1,0 +1,45 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:orientation="vertical"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="8dp"
+android:paddingBottom="12dp">
+
+    <TextView
+        android:id="@+id/title3"
+        android:layout_width="204dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/title_background"
+        android:elevation="8dp"
+        android:letterSpacing="0.03"
+        android:padding="12dp"
+        android:text="NBA歷史冷知識"
+        android:textColor="#333333"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+
+    <LinearLayout
+        android:id="@+id/content3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1.NBA 最初的名稱是 BAA（Basketball Association of America），1949 年才改成 NBA。
+    \n\n2.1979 年 NBA 才開始引進三分線，當時三分球不被重視。
+    \n\n3.威爾特·張伯倫（Wilt Chamberlain）在 1962 年單場狂砍 100 分，是 NBA 歷史紀錄。
+    \n\n4.洛杉磯湖人與波士頓塞爾提克是 NBA 奪冠次數最多的兩支隊伍。
+    \n\n5.NBA 最長比賽為 6 個延長（1951 年），總共打了 78 分鐘。
+    \n\n6.馬刺隊連續 22 年打進季後賽，是聯盟歷史最長紀錄。
+    \n\n7.勇士在 2015-16 賽季創下 73 勝 9 敗的歷史最佳戰績，卻沒奪冠。
+    \n\n8.拉塞爾（Bill Russell）擁有 11 枚冠軍戒，是 NBA 冠軍數最多的球員。
+    "
+            android:padding="18dp" />
+    </LinearLayout>
+</LinearLayout>

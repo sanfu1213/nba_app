@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 按下去時的樣式 -->
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <!-- 跟按鈕一樣：260dp x 260dp，強迫變成正圓 -->
+            <size
+                android:width="260dp"
+                android:height="260dp" />
+
+            <!-- 內部可以微微灰一點，你可自行改顏色 -->
+            <solid android:color="#555555" />
+
+            <!-- 外框白色圈 -->
+            <stroke
+                android:width="3dp"
+                android:color="#FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- 一般狀態 -->
+    <item>
+        <shape android:shape="oval">
+            <size
+                android:width="260dp"
+                android:height="260dp" />
+
+            <solid android:color="#444444" />
+
+            <stroke
+                android:width="3dp"
+                android:color="#FFFFFF" />
+        </shape>
+    </item>
+
+</selector>

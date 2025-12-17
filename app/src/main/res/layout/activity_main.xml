@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:fitsSystemWindows="true"
+    android:background="@drawable/gradient_background">
+
+    <!-- NBA Logo -->
+    <ImageView
+        android:id="@+id/homeImage"
+        android:layout_width="360dp"
+        android:layout_height="360dp"
+        android:src="@drawable/nba"
+        android:contentDescription="NBA Logo" />
+
+    <!-- 進入主頁按鈕（TextView） -->
+    <TextView
+        android:id="@+id/startButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:paddingHorizontal="28dp"
+        android:paddingVertical="10dp"
+        android:text="進入主頁"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/ma_gradient"
+        android:textColor="#000000"
+        android:gravity="center" />
+
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <!-- 圓角 -->
+    <corners android:radius="999dp"/>
+
+    <!-- 單色底 -->
+    <solid android:color="#14324A"/>
+
+    <!-- 內距 -->
+    <padding
+        android:left="6dp"
+        android:top="2dp"
+        android:right="6dp"
+        android:bottom="2dp"/>
+</shape>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <!-- 尺寸：小圓貼紙 -->
+    <size android:width="22dp" android:height="22dp"/>
+    <!-- 暖系底色（配你現在的暖灰風格） -->
+    <solid android:color="#F2DCC8"/>
+    <!-- 淺咖描邊，讓圓更立體；不想要邊框可刪掉這行 -->
+    <stroke android:width="1dp" android:color="#662B2621"/>
+    <!-- 一點內邊距，讓文字不貼邊 -->
+    <padding android:left="4dp" android:top="2dp" android:right="4dp" android:bottom="2dp"/>
+</shape>

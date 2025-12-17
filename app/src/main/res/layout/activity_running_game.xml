@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <view
+        android:id="@+id/gameView"
+        class="com.example.myapplication.minigames.runner.RunnerGameView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/topPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        android:layout_marginTop="45dp">
+
+        <TextView
+            android:id="@+id/tvPause"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="暫停"
+            android:textSize="20sp"
+            android:textColor="@android:color/white"
+            android:padding="8dp"
+            android:background="@drawable/pause_btn_bg" />
+
+    </LinearLayout>
+
+    <!-- 開始遊戲 + 倒數遮罩 -->
+    <LinearLayout
+        android:id="@+id/startOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#88000000"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvCountdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3"
+            android:textSize="48sp"
+            android:textColor="@android:color/white"
+            android:visibility="gone"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvStart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="開始"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:paddingLeft="32dp"
+            android:paddingRight="32dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:background="@drawable/pause_btn_bg" />
+        <!-- 這裡先共用 pause_btn_bg，如果你之後要改成圓角白底可以再換成別的 drawable -->
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/host"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:background="#88000000"
+        android:visibility="gone"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="分數：0"
+            android:textSize="28sp"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvBest"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="最佳紀錄：0"
+            android:textSize="22sp"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvRestart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="重新開始"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:padding="12dp"
+            android:background="@drawable/pause_btn_bg"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/tvQuit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="離開遊戲"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/pause_btn_bg" />
+
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 你原本的 FilterChip.Dark -->
+    <style name="FilterChip.Dark" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/chip_dark_selector</item>
+        <item name="chipStrokeColor">#66BBFFFF</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="rippleColor">#44FFFFFF</item>
+        <item name="chipCornerRadius">12dp</item>
+        <item name="android:checkable">true</item>
+    </style>
+
+    <!-- 額外補的 Material3 Button 樣式（讓 XML 不報錯） -->
+    <style name="Widget.Material3.Button.Filled" parent="Widget.Material3.Button" />
+
+    <style name="Widget.Material3.TextInputLayout.FilledBox.Dense"
+        parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+    </style>
+
+    <style name="Widget.Material3.TextInputEditText.FilledBox.Dense"
+        parent="Widget.Material3.TextInputEditText.FilledBox">
+        <item name="android:minHeight">44dp</item>
+    </style>
+
+
+    <style name="MainMenuButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">12dp</item>
+        <item name="android:textColor">#FFF9D1</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/title_background</item>
+    </style>
+
+    <style name="CareerHeaderCell">
+        <item name="android:layout_width">64dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="StatHeader">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="StatCell">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:gravity">center</item>
+    </style>
+</resources>

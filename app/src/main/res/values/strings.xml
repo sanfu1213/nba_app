@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 遊戲控件 -->
+    <string name="runner_pause">暫停</string>
+    <string name="runner_resume">繼續</string>
+    <string name="runner_start">開始遊戲</string>
+    <string name="runner_restart">重新開始</string>
+    <string name="runner_quit">離開遊戲</string>
+
+    <!-- 提示/分數 -->
+    <string name="runner_hint_play">左右滑動換道｜閃避防守</string>
+    <string name="runner_hint_press_resume">按「繼續」後遊戲才會開始</string>
+
+    <!-- 顯示用（layout 初始文案；實際跑時會被程式碼 setText 覆蓋） -->
+    <string name="runner_score_zero">分數：0</string>
+    <string name="runner_best_zero">最佳紀錄：0</string>
+
+    <!-- 格式化（若日後想用 getString 來帶分數） -->
+    <string name="runner_score_fmt">分數：%1$d</string>
+    <string name="runner_best_fmt">最佳紀錄：%1$d</string>
+    <string name="app_name">NBA小助手</string>
+
+    <!-- 畫筆顏色選單 -->
+    <string-array name="colors">
+        <item>Black</item>
+        <item>Red</item>
+        <item>Blue</item>
+        <item>Green</item>
+    </string-array>
+
+    <string name="delete_mode">刪除模式</string>
+    <string name="delete_mode_on">刪除模式：開</string>
+    <string name="delete_mode_off">刪除模式：關</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 選中：白字 -->
+    <item android:color="#FFFFFF" android:state_checked="true"/>
+    <!-- 未選：淡白字 -->
+    <item android:color="#B0FFFFFF"/>
+</selector>

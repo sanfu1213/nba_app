@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 底層：深藍到紫 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="180"
+                android:startColor="#0B1221"
+                android:centerColor="#1C1C2E"
+                android:endColor="#3B2667"
+                android:dither="true"/>
+        </shape>
+    </item>
+
+    <!-- 上層：紫到金淡光，疊加透明度 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="180"
+                android:startColor="#00FFFFFF"
+                android:centerColor="#66403066"
+                android:endColor="#884A3F24"
+                android:dither="true"/>
+        </shape>
+    </item>
+</layer-list>

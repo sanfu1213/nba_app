@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- 上方留白（加大一點，整組按鈕往下移） -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.8" />
+
+    <!-- 上：扁一點的小按鈕（左右內縮） -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/tacticBtnTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="12dp"
+        android:text="TOP"
+        android:fontFamily="@font/qingsong_b2"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2B2621"
+        app:cornerRadius="56dp"
+        android:elevation="10dp"
+        app:backgroundTint="#E6E1DA"
+        app:rippleColor="#26000000"
+        app:iconTint="@null" />
+
+    <!-- 中間留白 -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- 中：扁小按鈕（左右內縮） -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/tacticBtnMid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="12dp"
+        android:text="MID"
+        android:fontFamily="@font/qingsong_b2"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2B2621"
+        app:cornerRadius="56dp"
+        android:elevation="10dp"
+        app:backgroundTint="#E6E1DA"
+        app:rippleColor="#26000000"
+        app:iconTint="@null" />
+
+    <!-- 中下留白 -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- 下：扁小按鈕（左右內縮） -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/tacticBtnBottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:text="BOTTOM"
+        android:fontFamily="@font/qingsong_b2"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2B2621"
+        app:cornerRadius="56dp"
+        android:elevation="10dp"
+        app:backgroundTint="#E6E1DA"
+        app:rippleColor="#26000000"
+        app:iconTint="@null" />
+
+    <!-- 下方留白（略縮小） -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.7" />
+
+</LinearLayout>

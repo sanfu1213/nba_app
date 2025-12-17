@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication"
+        tools:targetApi="31">
+
+        <!-- 詳細頁 -->
+        <activity
+            android:name=".playerSearch.PlayerDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teamSearch.TeamDetailActivity"
+            android:exported="false" />
+
+        <!-- 戰術與提醒 -->
+        <activity
+            android:name=".TacticsListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TacticsCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".gameReminder.ui.ReminderListActivity"
+            android:exported="false" />
+
+        <!-- 賽程與頁面 -->
+        <activity
+            android:name=".game_schedule"
+            android:exported="false" />
+        <activity
+            android:name=".tactics_board"
+            android:exported="false"
+            android:launchMode="singleTop" />
+        <activity
+            android:name=".logo_game"
+            android:exported="false" />
+        <activity
+            android:name=".nba_history"
+            android:exported="false" />
+        <activity
+            android:name=".game_reminder"
+            android:exported="false" />
+        <activity
+            android:name=".rules"
+            android:exported="false" />
+        <activity
+            android:name=".team_search"
+            android:exported="false" />
+        <activity
+            android:name=".player_search"
+            android:exported="false" />
+
+        <!-- 小遊戲入口頁 -->
+        <activity
+            android:name=".fun_game"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Runner 小遊戲 -->
+        <activity
+            android:name=".minigames.runner.RunningGameActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- 主要頁面們 -->
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 提醒廣播接收器 -->
+        <receiver
+            android:name=".ReminderReceiver"
+            android:exported="false" />
+
+        <service
+            android:name=".TaskRemovalWatcher"
+            android:exported="false"
+            android:stopWithTask="true" />
+
+    </application>
+</manifest>

@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:padding="2dp"
+    android:background="@drawable/title_background">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="#0F2132"
+        app:strokeWidth="0dp"
+        app:strokeColor="@android:color/transparent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <!-- ==========================
+                 頭部區域（維持原樣）
+                 ========================== -->
+            <LinearLayout
+                android:id="@+id/headerArea"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/ivTeamLogo"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:scaleType="centerInside" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvTeamZh"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFFFFF"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvTeamEn"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#B0FFFFFF"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvSpan"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="#99FFFFFF"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvViewTeam"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="查看球隊"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="6dp"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/title_background" />
+
+                <TextView
+                    android:id="@+id/tvCollapse"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="收起"
+                    android:layout_marginStart="6dp"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="6dp"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/title_background" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="8dp"
+                android:background="#33FFFFFF" />
+
+            <!-- ==========================
+                 Scroll 區域：表頭 + RecyclerView
+                 ========================== -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- 表頭 -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingVertical="6dp">
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="70dp"
+                            android:layout_height="wrap_content"
+                            android:text="賽季"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="55dp"
+                            android:layout_height="wrap_content"
+                            android:text="場數"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="55dp"
+                            android:layout_height="wrap_content"
+                            android:text="得分"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="55dp"
+                            android:layout_height="wrap_content"
+                            android:text="籃板"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="55dp"
+                            android:layout_height="wrap_content"
+                            android:text="助攻"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="55dp"
+                            android:layout_height="wrap_content"
+                            android:text="抄截"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="55dp"
+                            android:layout_height="wrap_content"
+                            android:text="阻攻"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="65dp"
+                            android:layout_height="wrap_content"
+                            android:text="命中%"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="65dp"
+                            android:layout_height="wrap_content"
+                            android:text="三分%"/>
+
+                        <TextView
+                            style="@style/StatHeader"
+                            android:layout_width="65dp"
+                            android:layout_height="wrap_content"
+                            android:text="罰球%"/>
+
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rvYearStats"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

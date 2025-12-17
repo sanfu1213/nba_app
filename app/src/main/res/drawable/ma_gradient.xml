@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+
+    <!-- 圓角 -->
+    <corners android:radius="16dp"/>
+
+    <!-- 邊距 -->
+    <padding
+        android:left="12dp"
+        android:top="8dp"
+        android:right="12dp"
+        android:bottom="8dp"/>
+
+    <!-- 垂直漸層：上白 → 中淺灰 → 下淺橘 -->
+    <gradient
+        android:type="linear"
+        android:angle="270"
+        android:startColor="#FFFFFFFF"
+        android:centerColor="#FFDDDDDD"
+        android:endColor="#FFFFE0B2"/>
+</shape>

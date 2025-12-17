@@ -1,0 +1,36 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:paddingBottom="12dp">
+
+    <TextView
+        android:id="@+id/title2"
+        android:layout_width="204dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/title_background"
+        android:elevation="8dp"
+        android:letterSpacing="0.03"
+        android:padding="12dp"
+        android:text="有趣的規則"
+        android:textColor="#333333"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/content2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="18dp"
+            android:text="1. 自拋自接不一定走步。\n\n2. 罰球其實可以跳投。\n\n3. 最後 2 分鐘攻防轉換可請暫停。\n\n4. 垃圾話干擾罰球會吃 T。\n\n5. 球卡框要跳球決定。\n\n6. 比賽禁戴金屬飾品。\n\n7. 掛籃太久會被判技術犯規。\n\n8. 教練不能超出技術區。" />
+    </LinearLayout>
+</LinearLayout>

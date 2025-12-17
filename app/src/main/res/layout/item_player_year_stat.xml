@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:columnCount="10"
+    android:paddingVertical="4dp">
+
+    <!-- 賽季 -->
+    <TextView
+        android:id="@+id/tvSeason"
+        style="@style/StatCell"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 場數 -->
+    <TextView
+        android:id="@+id/tvGP"
+        style="@style/StatCell"
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 得分 -->
+    <TextView
+        android:id="@+id/tvPTS"
+        style="@style/StatCell"
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 籃板 -->
+    <TextView
+        android:id="@+id/tvREB"
+        style="@style/StatCell"
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 助攻 -->
+    <TextView
+        android:id="@+id/tvAST"
+        style="@style/StatCell"
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 抄截 -->
+    <TextView
+        android:id="@+id/tvSTL"
+        style="@style/StatCell"
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 阻攻 -->
+    <TextView
+        android:id="@+id/tvBLK"
+        style="@style/StatCell"
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 命中% -->
+    <TextView
+        android:id="@+id/tvFG"
+        style="@style/StatCell"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 三分% -->
+    <TextView
+        android:id="@+id/tvFG3"
+        style="@style/StatCell"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- 罰球% -->
+    <TextView
+        android:id="@+id/tvFT"
+        style="@style/StatCell"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+</GridLayout>

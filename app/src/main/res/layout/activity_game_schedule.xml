@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fitsSystemWindows="true">
+
+    <!-- 上方遮罩 -->
+<View
+    android:id="@+id/view3"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:background="@drawable/layout_background2"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintBottom_toBottomOf="@+id/title"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 標題 -->
+<TextView
+    android:id="@+id/title"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="賽程"
+    android:textSize="26sp"
+    android:textStyle="bold"
+    android:textColor="#FFFFFF"
+    android:layout_marginTop="20dp"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 月份顯示 -->
+<TextView
+    android:id="@+id/tvMonth"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="2025 年 10 月"
+    android:textSize="18sp"
+    android:textStyle="bold"
+    android:textColor="#FFEA00"
+    android:layout_marginTop="8dp"
+    app:layout_constraintTop_toBottomOf="@+id/view3"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- 日期條 -->
+<androidx.recyclerview.widget.RecyclerView
+    android:id="@+id/rvDateStrip"
+    android:layout_width="0dp"
+    android:layout_height="64dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:clipToPadding="false"
+    android:background="#111111"
+    app:layout_constraintTop_toBottomOf="@+id/tvMonth"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Loading -->
+<ProgressBar
+    android:id="@+id/progress"
+    style="?android:attr/progressBarStyleLarge"
+    android:layout_width="40dp"
+    android:layout_height="40dp"
+    android:visibility="gone"
+    app:layout_constraintTop_toBottomOf="@+id/rvDateStrip"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 空狀態 -->
+<TextView
+    android:id="@+id/tvEmpty"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="這天沒有賽事"
+    android:textSize="16sp"
+    android:textStyle="bold"
+    android:textColor="#FFEA00"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:visibility="gone"
+    app:layout_constraintTop_toBottomOf="@+id/rvDateStrip"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- 賽程列表 -->
+<androidx.recyclerview.widget.RecyclerView
+    android:id="@+id/rvGames"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:padding="6dp"
+    app:layout_constraintTop_toBottomOf="@+id/progress"
+    app:layout_constraintBottom_toTopOf="@+id/home"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Home 鍵 -->
+<ImageView
+    android:id="@+id/home"
+    android:layout_width="33dp"
+    android:layout_height="103dp"
+    android:layout_marginBottom="16dp"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:srcCompat="@drawable/building" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>

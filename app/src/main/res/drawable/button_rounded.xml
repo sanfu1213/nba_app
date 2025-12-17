@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 背景顏色（NBA 藍色） -->
+    <solid android:color="#1E88E5" /> <!-- NBA 藍色 -->
+
+    <!-- 圓角 -->
+    <corners android:radius="30dp" /> <!-- 讓按鈕圓潤 -->
+
+    <!-- 按鈕陰影效果（適用於 API 21+） -->
+    <padding android:left="10dp" android:right="10dp" android:top="5dp" android:bottom="5dp"/>
+</shape>

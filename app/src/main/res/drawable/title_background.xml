@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">  <!-- 點擊時的水波顏色（半透明白） -->
+
+    <item>
+        <shape android:shape="rectangle">
+            <!-- 圓角 -->
+            <corners android:radius="16dp" />
+
+            <!-- 漸層背景 -->
+            <gradient
+                android:type="linear"
+                android:angle="45"
+                android:startColor="#FFE0B2"
+            android:centerColor="#FFB74D"
+            android:endColor="#FFCC80"
+            android:dither="true" />
+        </shape>
+    </item>
+
+</ripple>
